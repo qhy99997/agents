@@ -1,0 +1,10 @@
+# Local plugin sources and linked taskboard skills
+/plugin-sources/
+/skills/tb-plan
+/skills/tb-work
+
+# OS / editor artifacts
+.DS_Store
+Thumbs.db
+desktop.ini
+*.tmp
