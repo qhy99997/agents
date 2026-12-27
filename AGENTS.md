@@ -32,5 +32,5 @@
 
 ## 本地运行环境
 
-- **Windows Shell**：本机已安装 PowerShell 7（`C:\Program Files\PowerShell\7\pwsh.exe`，已加入系统 `PATH`）。在 Windows 执行命令或脚本时，一律使用 PowerShell 7（`pwsh`）语法与运行时，不要显式调用旧版 Windows PowerShell 5.1（`powershell.exe`）。
+- **Windows Shell**：本机已安装 PowerShell 7（已加入系统 `PATH`，直接调用 `pwsh`）。在 Windows 执行命令或脚本时，一律使用 PowerShell 7（`pwsh`）语法与运行时，不要显式调用旧版 Windows PowerShell 5.1（`powershell.exe`）。
 - **网络代理**：本地代理 `http://127.0.0.1:7890` 已获用户长期批准。访问 GitHub、下载站点等外网缓慢或失败时改走此代理；直连正常则不使用。
